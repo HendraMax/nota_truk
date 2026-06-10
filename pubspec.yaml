@@ -1,0 +1,42 @@
+name: nota_truk
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Library Tambahan untuk Aplikasi Nota (Sudah Diperbaiki Spasinya)
+  pdf: ^3.10.4
+  printing: ^5.11.1
+  image_picker: ^1.0.0
+  shared_preferences: ^2.2.1
+  uuid: ^4.0.0
+  intl: ^0.19.0
+
+  cupertino_icons: ^1.0.8
+  collection: ^1.19.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  # Asset Logo Toko (Sudah Diperbaiki Spasinya agar Terbaca)
+  assets:
+    - assets/logo_satu_hati_olif.png
